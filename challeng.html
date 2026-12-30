@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Teacher License Assistant</title>
+
+    <link rel="stylesheet" href="challeng.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>مساعد الرخصة المهنية للمعلمين</h1>
+        <p>قيّم مستواك، واكتشف نقاط قوتك وفرص التحسين</p>
+    </header>
+
+    <main>
+
+        <section class="welcome">
+            <h2>مرحباً بك في منصتنا التعليمية</h2>
+
+            <p>
+                منصة تساعد المعلمين على تقييم مستواهم
+                والاستعداد لاختبار الرخصة المهنية.
+            </p>
+
+            <h3>بيانات المعلم</h3>
+
+            <form id="teacherForm">
+
+                <label for="teacherName">اسم المعلم:</label>
+                <input
+                    type="text"
+                    id="teacherName"
+                    placeholder="أدخل اسمك"
+                    required
+                >
+
+                <label for="specialty">التخصص:</label>
+
+                <select id="specialty" required>
+                    <option value="">اختر تخصصك</option>
+                    <option value="math">الرياضيات</option>
+                    <option value="science">العلوم</option>
+                    <option value="arabic">اللغة العربية</option>
+                    <option value="english">اللغة الإنجليزية</option>
+                    <option value="computer">الحاسب الآلي</option>
+                    <option value="islamic">الدراسات الإسلامية</option>
+                </select>
+
+                <label for="experience">سنوات الخبرة:</label>
+
+                <input
+                    type="number"
+                    id="experience"
+                    min="0"
+                    placeholder="عدد سنوات الخبرة"
+                    required
+                >
+
+                <button type="submit">
+                    ابدأ الاختبار
+                </button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Teacher License Assistant © 2026</p>
+    </footer>
+
+    <script src="challeng.js"></script>
+
+</body>
+</html>
